@@ -1,9 +1,9 @@
 class PipetailCloud < Formula
   desc "Command-line client and MCP server for pipetail.cloud"
   homepage "https://pipetail.cloud"
-  url "https://github.com/pipetail/homebrew-tap/releases/download/v0.1.59/pipetail-cloud.mjs"
-  version "0.1.59"
-  sha256 "9fd83fd2420e27237450072c34d9584faa64232906c1de6bf603f994298abd7a"
+  url "https://github.com/pipetail/homebrew-tap/releases/download/v0.1.60/pipetail-cloud.mjs"
+  version "0.1.60"
+  sha256 "39c862e2ace85d3104cd2687ee6b87ce03c62acd0cc4004ce059f5f7abb21489"
 
   depends_on "node"
 
